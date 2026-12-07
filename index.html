@@ -1,0 +1,376 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Eka Kusuma Darmoko | Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- VALORANT OPENING SCREEN -->
+<div class="intro-screen" id="introScreen">
+
+<div class="character character-jett">
+    <img src="img/Jett_Artwork_Full (1).png" alt="Jett Valorant">
+</div>
+
+<div class="character character-phoenix">
+    <img src="img/Phoenix (1).png" alt="Phoenix Valorant">
+</div>
+
+    <div class="intro-content">
+
+        <p class="intro-label">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>EKA<span>.</span></h1>
+
+        <h2>PLAYER PROFILE INITIALIZED</h2>
+
+        <div class="intro-line"></div>
+
+        <p class="intro-description">
+            PERSONAL PORTFOLIO EXPERIENCE
+        </p>
+
+        <button class="enter-button" id="enterButton">
+            ▶ PRESS TO ENTER
+        </button>
+
+        <p class="intro-footer">
+            CLICK TO START YOUR EXPERIENCE
+        </p>
+
+    </div>
+
+    <div class="intro-version">
+        VERSION 2026.01
+    </div>
+
+</div>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="backgroundMusic" loop>
+    <source src="audio/instrumental.mp3" type="audio/mpeg">
+</audio>
+
+<!-- MUSIC CONTROL PANEL -->
+<div class="music-control" id="musicControl">
+
+    <button id="musicToggle" class="music-toggle" aria-label="Pengaturan musik">
+        ♫
+    </button>
+
+    <div class="music-panel" id="musicPanel">
+
+        <div class="music-header">
+            <span>MUSIC SETTINGS</span>
+            <span id="volumeValue">25%</span>
+        </div>
+
+        <input
+            type="range"
+            id="volumeSlider"
+            min="0"
+            max="100"
+            value="25"
+        >
+
+        <button id="muteButton" class="mute-button">
+            MUTE MUSIC
+        </button>
+
+    </div>
+
+</div>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">EKA DARMOKO<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#skills">SKILLS</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+  
+<!-- HOME / PLAYER PROFILE -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <p class="section-number">01 — PLAYER PROFILE</p>
+
+        <h1>HELLO, I'M <span>EKA.</span></h1>
+
+        <h2>TECH ENTHUSIAST.</h2>
+
+        <p>
+            A student who is passionate about web development,
+            programming, and technology.
+        </p>
+
+        <a href="#about" class="btn">EXPLORE MORE</a>
+    </div>
+
+    <div class="hero-image">
+        <div class="image-frame">
+            <img src="img/image.png" alt="Foto profil Eka Kusuma Darmoko">
+        </div>
+        <span class="image-decoration">E</span>
+    </div>
+</section>
+
+
+    <!-- PERSONAL BRANDING -->
+    <section id="about" class="about">
+        <p class="section-number">02 — MY IDENTITY</p>
+
+        <h2>WHO AM I<span>?</span></h2>
+
+        <div class="about-content">
+
+            <div class="about-intro">
+                <h3>ABOUT ME.</h3>
+
+                <p>
+                    Halo, saya Eka Kusuma Darmoko, seorang pelajar
+                    dari SMK Negeri 1 Kota Blitar jurusan Teknik
+                    Jaringan Komputer dan Telekomunikasi (TJKT).
+                </p>
+
+                <p>
+                    Saya memiliki ketertarikan besar terhadap dunia
+                    teknologi, khususnya Web Development dan
+                    Programming. Saya senang mempelajari hal-hal
+                    baru, mengeksplorasi ide, serta mengembangkan
+                    kemampuan untuk menciptakan sesuatu yang
+                    bermanfaat melalui teknologi.
+                </p>
+            </div>
+
+            <div class="personality">
+                <h3>MY PERSONALITY.</h3>
+
+                <div class="personality-item">
+                    <span>01</span>
+                    <div>
+                        <h4>CONTINUOUS LEARNER</h4>
+                        <p>Selalu terbuka untuk mempelajari hal baru.</p>
+                    </div>
+                </div>
+
+                <div class="personality-item">
+                    <span>02</span>
+                    <div>
+                        <h4>DISCIPLINED</h4>
+                        <p>Mengutamakan kedisiplinan dan tanggung jawab.</p>
+                    </div>
+                </div>
+
+                <div class="personality-item">
+                    <span>03</span>
+                    <div>
+                        <h4>PROBLEM SOLVER</h4>
+                        <p>Senang menganalisis masalah dan mencari solusi.</p>
+                    </div>
+                </div>
+
+                <div class="personality-item">
+                    <span>04</span>
+                    <div>
+                        <h4>ADAPTIVE</h4>
+                        <p>Mampu menyesuaikan diri dengan tantangan baru.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="focus">
+            <h3>MY FOCUS.</h3>
+
+            <div class="focus-grid">
+                <div class="focus-card">
+                    <h4>WEB DEVELOPMENT</h4>
+                    <p>
+                        Mempelajari pembuatan dan pengembangan website
+                        yang menarik, responsif, dan fungsional.
+                    </p>
+                </div>
+
+                <div class="focus-card">
+                    <h4>PROGRAMMING</h4>
+                    <p>
+                        Mengembangkan kemampuan logika dan membuat
+                        solusi melalui kode pemrograman.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="vision">
+            <p class="section-number">MY FUTURE GOAL</p>
+            <h3>BECOME A WEB DEVELOPER.</h3>
+            <p>
+                Saya ingin menjadi seorang Web Developer yang mampu
+                membangun website berkualitas, memberikan solusi
+                melalui teknologi, dan terus mengembangkan kemampuan
+                mengikuti perkembangan zaman.
+            </p>
+        </div>
+    </section>
+
+    
+<!-- SKILLS -->
+<section id="skills" class="skills">
+
+    <p class="section-number">03 — MY ABILITIES</p>
+
+    <h2>MY SKILLS<span>.</span></h2>
+
+    <p class="skills-description">
+        Skills and technologies I continue to develop.
+    </p>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <span class="skill-number">01</span>
+            <h3>HTML</h3>
+            <p>Web Structure</p>
+            <div class="skill-level">
+                <div class="skill-progress" style="width: 35%;"></div>
+            </div>
+            <span class="skill-status">BEGINNER</span>
+        </div>
+
+        <div class="skill-card">
+            <span class="skill-number">02</span>
+            <h3>CSS</h3>
+            <p>Web Styling</p>
+            <div class="skill-level">
+                <div class="skill-progress" style="width: 30%;"></div>
+            </div>
+            <span class="skill-status">BEGINNER</span>
+        </div>
+
+        <div class="skill-card">
+            <span class="skill-number">03</span>
+            <h3>JAVASCRIPT</h3>
+            <p>Web Programming</p>
+            <div class="skill-level">
+                <div class="skill-progress" style="width: 20%;"></div>
+            </div>
+            <span class="skill-status">BEGINNER</span>
+        </div>
+
+        <div class="skill-card">
+            <span class="skill-number">04</span>
+            <h3>UI / UX DESIGN</h3>
+            <p>User Interface Design</p>
+            <div class="skill-level">
+                <div class="skill-progress" style="width: 25%;"></div>
+            </div>
+            <span class="skill-status">BEGINNER</span>
+        </div>
+
+        <div class="skill-card">
+            <span class="skill-number">05</span>
+            <h3>PROGRAMMING</h3>
+            <p>Logic & Coding</p>
+            <div class="skill-level">
+                <div class="skill-progress" style="width: 20%;"></div>
+            </div>
+            <span class="skill-status">BEGINNER</span>
+        </div>
+
+    </div>
+
+</section>
+
+ 
+<!-- CONTACT -->
+<section id="contact" class="contact">
+
+    <p class="section-number">04 — ESTABLISH CONNECTION</p>
+
+    <h2>LET'S CONNECT<span>.</span></h2>
+
+    <p class="contact-description">
+        Punya pertanyaan atau ingin berkolaborasi?
+        Hubungi saya melalui kontak berikut.
+    </p>
+
+    <div class="contact-grid">
+
+        <a href="mailto:ekadarmoko47@gmail.com"
+           class="contact-card">
+
+            <span>01 / EMAIL</span>
+            <h3>EMAIL ME</h3>
+            <p>ekadarmoko47@gmail.com</p>
+
+        </a>
+
+        <a href="https://github.com/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="contact-card">
+
+            <span>02 / GITHUB</span>
+            <h3>GITHUB PROFILE</h3>
+            <p>Explore my projects</p>
+
+        </a>
+
+        <a href="https://instagram.com/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="contact-card">
+
+            <span>03 / INSTAGRAM</span>
+            <h3>INSTAGRAM</h3>
+            <p>Connect with me</p>
+
+        </a>
+
+        <a href="https://wa.me/085731154890"
+           target="_blank"
+           class="contact-card whatsapp">
+
+            <span>04 / WHATSAPP</span>
+
+            <h3>WHATSAPP</h3>
+
+            <p>Chat with me directly</p>
+
+        </a>
+
+    </div>
+
+</section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 EKA KUSUMA DARMOKO. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
