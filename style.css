@@ -1095,3 +1095,39 @@ header.scrolled {
         overflow-wrap: anywhere;
     }
 }
+
+/* =====================================
+   PROJECT SECTION
+===================================== */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    min-height: 190px;
+}
+
+.project-card h3 {
+    margin: 30px 0 12px;
+    font-size: 19px;
+}
+
+.project-card p {
+    color: var(--gray);
+    line-height: 1.6;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .project-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .project-card {
+        min-height: 150px;
+    }
+}
