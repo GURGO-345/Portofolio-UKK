@@ -1131,3 +1131,7 @@ header.scrolled {
         min-height: 150px;
     }
 }
+/* WARNA LABEL PROJECT */
+.projects .section-label {
+    color: var(--primary);
+}
